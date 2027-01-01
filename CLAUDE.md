@@ -52,7 +52,7 @@ Every API call is billed to the owner. Before running anything that sends many r
 
 ## Public repo rules
 
-- The repo is local for now. Publish it only when the owner says so (`DreamCodes4Life` on GitHub, like its siblings), and treat it as public from the start: no tokens, names, emails, employers or home paths in files, cells or outputs.
+- This repo is public: https://github.com/DreamCodes4Life/ccdv-p-exam-prep. Never commit tokens, names, emails, employers or home paths, in files, cells or outputs.
 - Write in our own words and link to the source. Don't copy course material: no slides, videos, pages of the docs or quiz answers.
 - After the exam, record only the result and the domains to improve, never the questions. Don't quote the exam guide's sample questions.
 
@@ -62,8 +62,8 @@ Every lesson gets its own branch, merged into `main` when it's done. Don't commi
 
 1. Start the branch from an up-to-date `main`, named after the step and lesson in the owner's style: `Observability_Traces`, `Guardrails_Hooks`.
 2. Commit on it after each meaningful step, with a short message that says what was learned or built.
-3. When the lesson is done, merge with `git merge --no-ff <branch>` and a message that says what the lesson added. Keep the branch.
-4. Push only once the repo is published and the owner has asked for it.
+3. When the lesson is done, push the branch (`git push -u origin <branch>`), merge it with `git merge --no-ff <branch>` and a message that says what the lesson added, then push `main`. Keep the branch, locally and on GitHub.
+4. Pushes go through `gh` as `DreamCodes4Life`. More than one GitHub account may be logged in, so check with `gh auth status` that it is the active one.
 
 The repo has a local commit identity with the GitHub noreply address. Don't override it. Ask before rewriting history or deleting branches.
 

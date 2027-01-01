@@ -9,21 +9,21 @@ The *Claude Certified Developer – Professional (CCDV-P) — Exam Prep* path in
 | # | Step | Domains | Hours | Lessons | Planned | Work in | Status |
 |---:|---|---|---:|---:|---|---|---|
 | 1 | [Claude Certified Developer – Professional: Exam Guide](#1-claude-certified-developer--professional-exam-guide) | all | 1.25 | 1 | 27 Jan 2027 | here |  |
-| 2 | [Claude Certified Developer – Foundations: Exam Guide](#2-claude-certified-developer--foundations-exam-guide) | background | 1 | 1 | 13 Jan 2027 | `ccdv-f-exam-prep` |  |
+| 2 | [Claude Certified Developer – Foundations: Exam Guide](#2-claude-certified-developer--foundations-exam-guide) | background | 1 | 1 | 13 Jan 2027 | [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |  |
 | 3 | [CCDV-P prep — Production Integration, Reliability and Grounding (20%)](#3-ccdv-p-prep--production-integration-reliability-and-grounding-20) | 2 | 1.75 | 4 | 27 Jan 2027 | here |  |
-| 4 | [Retrieval and grounding — RAG, citations and search results](#4-retrieval-and-grounding--rag-citations-and-search-results) | 2 | 3.75 | 5 | 18 Jan 2027 | `ccdv-f-exam-prep` |  |
+| 4 | [Retrieval and grounding — RAG, citations and search results](#4-retrieval-and-grounding--rag-citations-and-search-results) | 2 | 3.75 | 5 | 18 Jan 2027 | [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |  |
 | 5 | [CCDV-P prep — Advanced Agent Architecture and Orchestration (17%)](#5-ccdv-p-prep--advanced-agent-architecture-and-orchestration-17) | 1 | 4.75 | 8 | 27–28 Jan 2027 | here |  |
-| 6 | [Deployment surfaces and agent runtimes](#6-deployment-surfaces-and-agent-runtimes) | 1, 2 | 2.25 | 5 | 20 Jan 2027 | `ccdv-f-exam-prep` |  |
+| 6 | [Deployment surfaces and agent runtimes](#6-deployment-surfaces-and-agent-runtimes) | 1, 2 | 2.25 | 5 | 20 Jan 2027 | [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |  |
 | 7 | [CCDV-P prep — Observability and Production Monitoring (12%)](#7-ccdv-p-prep--observability-and-production-monitoring-12) | 3 | 3 | 5 | 28 Jan 2027 | here |  |
-| 8 | [Introduction to evals — Claude Academy](#8-introduction-to-evals--claude-academy) | 5 | 1 | 3 | 19 Jan 2027 | `ccdv-f-exam-prep` |  |
-| 9 | [Evaluating Claude systems — evals, judges and model upgrades](#9-evaluating-claude-systems--evals-judges-and-model-upgrades) | 5 | 2.5 | 4 | 19 Jan 2027 | `ccdv-f-exam-prep` |  |
+| 8 | [Introduction to evals — Claude Academy](#8-introduction-to-evals--claude-academy) | 5 | 1 | 3 | 19 Jan 2027 | [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |  |
+| 9 | [Evaluating Claude systems — evals, judges and model upgrades](#9-evaluating-claude-systems--evals-judges-and-model-upgrades) | 5 | 2.5 | 4 | 19 Jan 2027 | [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |  |
 | 10 | [CCDV-P prep — Evaluation Engineering and Quality Assurance (12%)](#10-ccdv-p-prep--evaluation-engineering-and-quality-assurance-12) | 5 | 1.5 | 3 | 29 Jan 2027 | here |  |
-| 11 | [Securing Claude applications and agents](#11-securing-claude-applications-and-agents) | 7 | 2.25 | 5 | 19–20 Jan 2027 | `ccdv-f-exam-prep` |  |
+| 11 | [Securing Claude applications and agents](#11-securing-claude-applications-and-agents) | 7 | 2.25 | 5 | 19–20 Jan 2027 | [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |  |
 | 12 | [CCDV-P prep — Runtime Guardrails and Production Security (11%)](#12-ccdv-p-prep--runtime-guardrails-and-production-security-11) | 7 | 3.75 | 7 | 29 Jan 2027 | here |  |
 | 13 | [CCDV-P prep — Advanced Debugging and Incident Response (10%)](#13-ccdv-p-prep--advanced-debugging-and-incident-response-10) | 4 | 2 | 5 | 30 Jan 2027 | here |  |
 | 14 | [CCDV-P prep — Agent Fleet Operations for Software Delivery (10%)](#14-ccdv-p-prep--agent-fleet-operations-for-software-delivery-10) | 8 | 2.25 | 5 | 30 Jan 2027 | here |  |
-| 15 | [Claude Code across an organisation](#15-claude-code-across-an-organisation) | 8 | 2.5 | 6 | 24–25 Jan 2027 | `ccar-p-exam-prep` |  |
-| 16 | [Models, effort, caching and cost](#16-models-effort-caching-and-cost) | 6 | 3 | 6 | 18–19 Jan 2027 | `ccdv-f-exam-prep` |  |
+| 15 | [Claude Code across an organisation](#15-claude-code-across-an-organisation) | 8 | 2.5 | 6 | 24–25 Jan 2027 | [ccar-p-exam-prep](https://github.com/DreamCodes4Life/ccar-p-exam-prep) |  |
+| 16 | [Models, effort, caching and cost](#16-models-effort-caching-and-cost) | 6 | 3 | 6 | 18–19 Jan 2027 | [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |  |
 | 17 | [CCDV-P prep — Cost and Latency Optimization at Scale (8%)](#17-ccdv-p-prep--cost-and-latency-optimization-at-scale-8) | 6 | 2.5 | 5 | 30–31 Jan 2027 | here |  |
 | 18 | [Hands-on — run one Claude agent in production (Developer – Professional)](#18-hands-on--run-one-claude-agent-in-production-developer--professional) | all | 10.5 | 7 | 31 Jan – 1 Feb 2027 | here |  |
 | 19 | [CCDV-P final review — sample questions and weak domains](#19-ccdv-p-final-review--sample-questions-and-weak-domains) | all | 2 | 3 | 1–2 Feb 2027 | here |  |
@@ -39,7 +39,7 @@ Read the official guide first (v1.0, November 2026, exam code CCDV-P). Eight dom
 
 ## 2. Claude Certified Developer – Foundations: Exam Guide
 
-[cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161303/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161303/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) · 1 h · background, no exam domain of its own · work in `ccdv-f-exam-prep`
+[cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161303/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161303/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) · 1 h · background, no exam domain of its own · work in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep)
 
 Read the official guide first (v1.1, 7 December 2026, exam code CCDV-F). Eight domains: Applications and Integration 20%, Agents and Workflows 17%, Prompt and Context Engineering 15%, Model Selection and Optimization 12%, Eval, Testing and Debugging 10%, Tools and MCP 10%, Claude Code 8%, Security and Safety 8%. The weights changed a lot from the July version (evals went from 2.6% to 10%), so older study notes can mislead.
 
@@ -58,7 +58,7 @@ Exam Domain 2, the largest: rate limits, fallbacks that tell a rate limit from a
 
 ## 4. Retrieval and grounding — RAG, citations and search results
 
-[anthropic.com/research/contextual-retrieval](https://www.anthropic.com/research/contextual-retrieval) · 3.75 h · exam domain 2 · work in `ccdv-f-exam-prep`
+[anthropic.com/research/contextual-retrieval](https://www.anthropic.com/research/contextual-retrieval) · 3.75 h · exam domain 2 · work in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep)
 
 Ground answers in your own documents: when to load everything and when to retrieve, contextual retrieval, chunking and reranking, and answers that cite their source or say "not found". Official docs, articles and cookbooks.
 
@@ -85,7 +85,7 @@ Exam Domain 1: subagents, Managed Agents, state that survives a restart, and con
 
 ## 6. Deployment surfaces and agent runtimes
 
-[platform.claude.com/docs/en/managed-agents/overview](https://platform.claude.com/docs/en/managed-agents/overview) · 2.25 h · exam domains 1, 2 · work in `ccdv-f-exam-prep`
+[platform.claude.com/docs/en/managed-agents/overview](https://platform.claude.com/docs/en/managed-agents/overview) · 2.25 h · exam domains 1, 2 · work in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep)
 
 Where Claude runs and who runs the agent loop: the Claude API, AWS, Google Cloud and Microsoft Foundry, and a self-hosted Agent SDK compared with Claude Managed Agents. Covers the platform differences the exams test, without a full cloud course. Official docs.
 
@@ -109,7 +109,7 @@ Exam Domain 3: traces for agent loops, token and cost metrics, service level ind
 
 ## 8. Introduction to evals — Claude Academy
 
-[academy.claude.com/courses/introduction-to-evals](https://academy.claude.com/courses/introduction-to-evals) · 1 h · exam domain 5 · work in `ccdv-f-exam-prep`
+[academy.claude.com/courses/introduction-to-evals](https://academy.claude.com/courses/introduction-to-evals) · 1 h · exam domain 5 · work in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep)
 
 Test Claude on your own cases to choose a model and prompt: an accuracy floor, code and LLM-judge grading, fixing the prompt before upgrading the model, and evals in CI with drift checks. About 1 h, free, on the public Claude Academy.
 
@@ -119,7 +119,7 @@ Test Claude on your own cases to choose a model and prompt: an accuracy floor, c
 
 ## 9. Evaluating Claude systems — evals, judges and model upgrades
 
-[platform.claude.com/docs/en/test-and-evaluate/develop-tests](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) · 2.5 h · exam domain 5 · work in `ccdv-f-exam-prep`
+[platform.claude.com/docs/en/test-and-evaluate/develop-tests](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) · 2.5 h · exam domain 5 · work in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep)
 
 From a success criterion to a release gate: defining and building evals, grading agents whose runs vary, calibrating an LLM judge against human labels, and moving to a new model version. Official docs and articles.
 
@@ -140,7 +140,7 @@ Exam Domain 5: suites that gate a release, judges you can trust, and quality on 
 
 ## 11. Securing Claude applications and agents
 
-[platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks) · 2.25 h · exam domain 7 · work in `ccdv-f-exam-prep`
+[platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks) · 2.25 h · exam domain 7 · work in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep)
 
 Prompt injection, least privilege, enforcement outside the model, and API keys. The exams prefer a control the model cannot talk its way around over a stronger prompt. Official docs.
 
@@ -190,7 +190,7 @@ Exam Domain 8: parallel coding agents, AI code review you can trust, and runs on
 
 ## 15. Claude Code across an organisation
 
-[code.claude.com/docs/en/admin-setup](https://code.claude.com/docs/en/admin-setup) · 2.5 h · exam domain 8 · work in `ccar-p-exam-prep`
+[code.claude.com/docs/en/admin-setup](https://code.claude.com/docs/en/admin-setup) · 2.5 h · exam domain 8 · work in [ccar-p-exam-prep](https://github.com/DreamCodes4Life/ccar-p-exam-prep)
 
 Take a workflow that works for one team to all of them, with central control: permission modes, plugins and marketplaces, managed settings, MCP allowlists and gateways. Official docs.
 
@@ -203,7 +203,7 @@ Take a workflow that works for one team to all of them, with central control: pe
 
 ## 16. Models, effort, caching and cost
 
-[platform.claude.com/docs/en/about-claude/models/choosing-a-model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model) · 3 h · exam domain 6 · work in `ccdv-f-exam-prep`
+[platform.claude.com/docs/en/about-claude/models/choosing-a-model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model) · 3 h · exam domain 6 · work in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep)
 
 Choose the model tier, effort level and caching layout for a workload, and find what is driving the bill. Official docs.
 

@@ -4,7 +4,7 @@ A map of this repo, kept up to date as it changes.
 
 ## What it is
 
-My working record while preparing for Anthropic's *Claude Certified Developer – Professional* exam (CCDV-P): 20 steps, 88 lessons, 53.5 hours. It is a study repo, not an app: nothing runs as a service. Local only, not on GitHub.
+My working record while preparing for Anthropic's *Claude Certified Developer – Professional* exam (CCDV-P): 20 steps, 88 lessons, 53.5 hours. It is a study repo, not an app: nothing runs as a service. Public on GitHub: https://github.com/DreamCodes4Life/ccdv-p-exam-prep.
 
 ## Parts and how they fit together
 
@@ -24,6 +24,7 @@ Nothing to run yet. Open the repo with Claude Code and say which lesson you want
 
 ## What changed last
 
+- **2027-01-01**: published on GitHub.
 - **2027-01-01**: the repo started, with the path as it was in Hubmonium that day.
 
 ## Presentations
